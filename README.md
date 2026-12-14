@@ -4,6 +4,8 @@ Herramienta **100 % local** en Python para auditar, comparar visualmente y mover
 
 Detecta tanto duplicados con el **mismo nombre** como duplicados ocultos con **distinto nombre** (copias temporales `temp_video_*` de Insta360 frente a sus `VID_*` originales, exportaciones repetidas, archivos `UUID` guardados varias veces desde WhatsApp/iOS, o versiones editadas con *Clean Up* de iOS).
 
+![Demostración del escáner y panel de revisión 100 % local](./assets/demo.gif)
+
 ---
 
 ## Requisitos

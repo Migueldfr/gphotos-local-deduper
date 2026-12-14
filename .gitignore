@@ -1,0 +1,13 @@
+# Sesiones locales, escaneos y cachés privadas (nunca subir al repositorio)
+sesion_chrome_gphotos/
+datos/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.env
+*credentials*.json
+*secret*
+*.pem
+*.key
+.playwright-mcp/
